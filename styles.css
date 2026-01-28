@@ -200,3 +200,19 @@ ul{
 .cta .signup{
     border: 2px white solid;
 }
+
+/* ----------------------------------------------------- */
+/* Section footer */
+
+.section-footer{
+    height: 20vh;
+    background-color: #1f2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-footer p {
+    color: white;
+    font-size: 24px;
+}
