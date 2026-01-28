@@ -142,3 +142,29 @@ ul{
     font-size: 16px;
     text-align: center;
 }
+
+/* ----------------------------------------------------- */
+/* Section quote */
+
+.section-quote{
+    background-color: #e5e7eb;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-quote p{
+    width: 50vw;
+    margin: 0;
+}
+
+.section-quote .quote{
+    font-size: 36px;
+    font-weight: 300;
+    color: #1f2937;
+}
+
+.section-quote .by{
+    text-align: right;
+    font-size: 24px;
+    font-weight: 700;
+}
