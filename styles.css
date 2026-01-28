@@ -13,19 +13,39 @@ ul{
     list-style-type: none;
 }
 
+.section{
+    height: 75vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.signup {
+    padding: 8px 32px;
+    border: none;
+    border-radius: 8px;
+
+    color: white;
+    background-color: #3882f6;
+
+    font-size: 16px;
+    font-weight: 700;
+}
+
 /* ----------------------------------------------------- */
 /* Section top */
 
 .section-top{
-    height: 75vh;
+    padding: 0 16vw;
     background-color: #1f2937;
     color: #f9f1f8;
 }
 
+/* Header */
 .header{
     padding: 24px 0;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
 }
 
@@ -37,4 +57,49 @@ ul{
 .header ul{
     display: flex;
     gap: 16px;
+    color: #e5e7eb;
+    font-size: 16px;
+}
+
+/* Top content */
+.top-content-container{
+    flex: 1;
+    display: flex;
+    justify-content: stretch;
+    align-items: center;
+}
+
+.top-content{
+    flex: 1;
+    height: 50%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.top-content .left{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.top-content .left .hero{
+    margin: 0;
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.top-content .left p{
+    margin: 32px 0;
+    flex: 1;
+    color: #e5e7eb;
+    font-size: 16px;
+}
+
+.top-content .right{
+    flex: 1;
+    background-color: rgba(229, 231, 235, 0.35);
 }
