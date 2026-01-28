@@ -168,3 +168,35 @@ ul{
     font-size: 24px;
     font-weight: 700;
 }
+
+/* ----------------------------------------------------- */
+/* Section cta */
+
+.section-cta{
+    justify-content: center;
+    align-items: center;
+}
+
+.cta{
+    background-color: #3882f6;
+    color: #f9f1f8;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 30%;
+    width: 80vw;
+    padding: 32px 0;
+    border-radius: 8px;
+}
+
+.cta p, .cta h1{
+    margin: 0;
+}
+
+.cta h1{
+    font-size: 24px;
+}
+
+.cta .signup{
+    border: 2px white solid;
+}
